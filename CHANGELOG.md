@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ---
 
+## [3.0.6] - 2026-12-04
+- [Editor] fixed drag script to hierarchy will open new window issue after Unity 6
+
 ## [3.0.5] - 2026-11-23
 - [AlibHelper] added FloorTo(float v, int digits) 
 
